@@ -1,0 +1,52 @@
+
+> frontend@0.1.0 lint
+> eslint
+
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\automacoes\whatsapp\[id]\page.tsx
+  15:11  warning  'id' is assigned a value but never used      @typescript-eslint/no-unused-vars
+  16:9   warning  'router' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\automacoes\whatsapp\page.tsx
+   47:28  warning  'id' is defined but never used                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+  238:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\crm\kanban\page.tsx
+  15:10  warning  'draggedCard' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  15:23  warning  'setDraggedCard' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\crm\leads\[id]\page.tsx
+  52:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\crm\leads\[id]\page.tsx:52:7
+  50 |   useEffect(() => {
+  51 |     if (lead && !formData.nome) {
+> 52 |       setFormData({
+     |       ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  53 |         nome: lead.nome,
+  54 |         email: lead.email || "",
+  55 |         whatsapp: lead.whatsapp || "",  react-hooks/set-state-in-effect
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\page.tsx
+  4:10  warning  'useOrganizacao' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\app\dashboard\personalizacao\page.tsx
+  107:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  170:15  warning  Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images                                                                                                                                                                              jsx-a11y/alt-text
+  178:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  185:19  warning  Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images                                                                                                                                                                              jsx-a11y/alt-text
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\components\dashboard\sidebar.tsx
+  132:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\klein\Codes-Work\jkenterprises\saastst\frontend\src\components\providers\theme-provider.tsx
+  28:17  warning  'session' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 14 problems (1 error, 13 warnings)
+
